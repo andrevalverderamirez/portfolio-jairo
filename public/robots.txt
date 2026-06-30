@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jairo-valverde.vercel.app/sitemap.xml
